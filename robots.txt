@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akinwg-blip.github.io/yeonmalkok/sitemap.xml
